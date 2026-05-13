@@ -1,4 +1,4 @@
-# Environment
+
 
 Building this application is relatively platform-agnostic, but it requires that conda is installed and that [conda-lock](https://github.com/conda/conda-lock) is installed. One of the easiest ways to install this is to use the base conda environment.
 
