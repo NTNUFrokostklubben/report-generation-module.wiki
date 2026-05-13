@@ -1,7 +1,7 @@
 # User guide
 
 ## Download 
-Go to [[releases](https://github.com/NTNUFrokostklubben/report-generation-module/releases)](https://github.com/NTNUFrokostklubben/report-generation-module/releases), open the assets dropdown for the latest version, and download for Windows (Linux might be implemented in the future).
+Go to [releases](https://github.com/NTNUFrokostklubben/report-generation-module/releases), open the assets dropdown for the latest version, and download for Windows (Linux might be implemented in the future).
 The folder must be extracted before running.
 ## Running
 The report generation service server can be started either as a executable through file explorer or through command line.
