@@ -1,0 +1,20 @@
+Once the env has been activated, build for the platform you are currently on
+```shell
+pyinstaller server.spec
+```
+The `server.spec` file should handle linux/windows lib linking automatically. This does NOT work for linux currently.
+Once the build is finished, it should be present under dist/server in the root of the project.
+
+## Expanding
+
+If more packages are required from conda it is important that these are added manually to the environment.yaml file and that a new conda-lock.yml file is generated.
+Exporting the environment will cause multiple platform specific packages to be included in the environment.yaml file which breaks cross-compiling.
+
+
+Once a module has been installed and added manually to environment.yaml, run the following command to generate the new conda-lock.yml file.
+```shell
+conda-lock -f environment.yaml -p win-64 -p linux-64
+```
+
+When install the new lock-file has been created, verify that a new environment can be created from it using conda-lock install.
+Also check that the project builds and that it runs.
